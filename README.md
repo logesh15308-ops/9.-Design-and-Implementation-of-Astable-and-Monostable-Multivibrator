@@ -76,18 +76,25 @@ RA=7.2KΩ, RB= 3.6KΩ
 
 
   **CIRCUIT DIAGRAM**
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/d53cca5d-2de2-4dfe-b1f0-94c46cebe4e1" />
+  
+<img width="1600" height="1216" alt="image" src="https://github.com/user-attachments/assets/fbe1ace7-031e-40a6-88b0-900e7df16131" />
+<img width="1600" height="1213" alt="image" src="https://github.com/user-attachments/assets/985e21d9-7566-4439-b76e-2fad768f4454" />
 
 
   **MODEL GRAPH:**
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/bedb5ec9-ef90-40c2-98c6-a7bbb7ebd079" />
+
+<img width="1458" height="1080" alt="image" src="https://github.com/user-attachments/assets/24887db1-488d-4532-b731-4dafaf909334" />
+<img width="1321" height="939" alt="image" src="https://github.com/user-attachments/assets/5965e7c9-65a2-4277-b856-d1d0ab7cccf2" />
 
 
   **TABULATION:**
- <img width="1599" height="899" alt="image" src="https://github.com/user-attachments/assets/ab858946-7699-4f86-b555-c04be02b197d" />
+ 
+<img width="1599" height="1077" alt="image" src="https://github.com/user-attachments/assets/3999094c-e5c9-4c87-b02e-65eef7f52cbb" />
+<img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/7ca4fbb1-5b5e-434b-a2d9-a0d14ceb8f28" />
 
+**GRAPH:**
 
-
+<img width="1034" height="1422" alt="image" src="https://github.com/user-attachments/assets/f2b5ce53-1c3b-4a6f-a80a-d29c75751fd8" />
 
 
 **RESULT:**
